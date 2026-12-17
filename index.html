@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wer weiß denn Jeopardy?</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section id="screen-start" class="screen">
+        <h1>Hauptmenü</h1>
+
+        <div>
+            <label for="input-team-r">Team Rot</label>
+            <input id="input-team-r" type="text" value="Rot">
+
+            <label for="input-team-b">Team Blau</label>
+            <input id="input-team-b" type="text" value="Blau">
+        </div>
+        <div>
+            <label for="input-mode">Modus:</label>
+            <select name="mode" id="input-mode">
+                <option value="normal">Normal</option>
+                <option value="hard">Schwer</option>
+                <option value="kids">Kids</option>
+            </select>
+
+            <label for="input-minus-pts">Minuspunkte?</label>
+            <input type="checkbox" id="input-minus-pts">
+
+            <label for="input-counter">Konter?</label>
+            <input type="checkbox" id="input-counter">
+        </div>
+
+        <div>
+            <label for="input-catalog">Fragenkatalog (CSV)</label>
+            <input type="file" id="input-catalog" accept=".csv">
+        </div>
+
+        <button id="btn-start">Spiel starten</button>
+    </section>
+
+    <section id="screen-board" class="screen">
+        <h1>Spielbrett</h1>
+        
+        <div id="scoreboard">
+            <span id="score-red"></span>
+            <span id="turn-info"></span>
+            <span id="score-blue"></span>
+        </div>
+        
+        <div id="board"></div>
+    </section>
+
+    <section id="screen-question" class="screen">
+        <p id="question-info">Kategorie - am Zug: Team Rot</p>
+        
+        <h2 id="question-text">Kann hier die Frage stehen?</h2>
+        <div class="answers">
+            <button class="answer" data-answer="A">A: <span id="answer-a"></span></button>
+            <button class="answer" data-answer="B">B: <span id="answer-b"></span></button>
+            <button class="answer" data-answer="C">C: <span id="answer-c"></span></button>
+        </div>
+
+        <div id="resolution" hidden>
+            <p id="resolution-result">Hier kommt das Ergebnis!</p>
+            <p id="resolution-funfact">Etwas interessantes über die Antwort</p>
+
+            <button id="btn-continue">Weiter</button>
+        </div>
+    </section>
+
+    <section id="screen-winner" class="screen">
+        <h1>Sieger</h1>
+        <button data-target="screen-start">Hauptmenü</button>
+    </section>
+
+    <script src="js/lib/papaparse.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
