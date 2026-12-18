@@ -56,7 +56,25 @@
         <p id="question-info">Kategorie - am Zug: Team Rot</p>
         
         <h2 id="question-text">Kann hier die Frage stehen?</h2>
-        <div class="answers">
+
+        <div id="buzzer-options" hidden>
+            <button id="btn-buzz-red"></button>
+            <button id="btn-buzz-blue"></button>
+        </div>
+
+        <div id="buzzer-reveal" hidden>
+            <button id="btn-show-solution">Lösung zeigen</button>
+        </div>
+
+        <div id="buzzer-judge" hidden>
+            <p id="buzzer-solution"></p>
+            <div id="judge-buttons">
+                <button id="btn-judge-correct">Richtig</button>
+                <button id="btn-judge-wrong">Falsch</button>
+            </div>
+        </div>
+
+        <div id="answers" class="answers">
             <button class="answer" data-answer="A">A: <span id="answer-a"></span></button>
             <button class="answer" data-answer="B">B: <span id="answer-b"></span></button>
             <button class="answer" data-answer="C">C: <span id="answer-c"></span></button>
@@ -70,8 +88,28 @@
         </div>
     </section>
 
+    <section id="screen-round-end" class="screen">
+        <h1 id="round-end-title"></h1>
+        <p id="round-end-scores"></p>
+
+        <div id="round2-options">
+            <label for="input-mode-round2">Schwierigkeit für Runde 2:</label>
+            <select id="input-mode-round2">
+                <option value="normal">Normal</option>
+                <option value="hard">Schwer</option>
+                <option value="kids">Kids</option>
+            </select>
+            <button id="btn-round2">Runde 2 starten</button>
+        </div>
+
+        <button id="btn-finale" disabled>Finale</button>
+        <button id="btn-new-game">Neues Spiel</button>
+        <button id="btn-finish">Spiel beenden</button>
+    </section>
+
     <section id="screen-winner" class="screen">
-        <h1>Sieger</h1>
+        <h1 id="winner-title"></h1>
+        <p id="winner-scores"></p>
         <button data-target="screen-start">Hauptmenü</button>
     </section>
 

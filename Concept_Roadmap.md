@@ -18,7 +18,7 @@ Stand: 17.12.2026 · Ziel: spielbereit am **Heiligabend (Do, 24.12.)**, nach dem
 - Optional **Konter:** Bei falscher Antwort darf das andere Team aus den 2 übrigen Antworten wählen und bekommt die halben Punkte.
 
 **Ablauf:**
-0. Startfrage – eine einfache Buzzerfrage: Wer zuerst buzzert, antwortet. Richtig → dieses Team beginnt Runde 1, falsch → das andere Team beginnt.
+0. Startfrage – eine einfache, offene Buzzerfrage (keine Antwortmöglichkeiten): Wer zuerst buzzert, sagt die Antwort laut. Der Moderator klickt „Lösung zeigen“, die Lösung erscheint, und er wertet per „Richtig“ / „Falsch“. Richtig → dieses Team beginnt Runde 1, falsch → das andere Team beginnt.
 1. Runde 1 – Schwierigkeit wird im Hauptmenü gewählt (Normal / Schwer / Kids), Punkte 100–500
 2. Zwischenscreen „Runde beendet“ – Punktestand, dazu die Wahl:
    - **Runde 2** – Schwierigkeit neu wählen, doppelte Punkte (200–1000), nur nach Runde 1
@@ -48,7 +48,7 @@ Stand: 17.12.2026 · Ziel: spielbereit am **Heiligabend (Do, 24.12.)**, nach dem
 - Blatt „Fragen“, Spalten (exakt so): `mode` · `category` · `rank` · `question` · `answerA` · `answerB` · `answerC` · `correct` · `funFact`
 - Entfallen gegenüber v1: Punkte (hängen an der Runde), Typ, Themen-Set (eine CSV pro Thema), Aktiv
 - 54 Fragen, neu sortiert: **normal** 5 Kategorien (Weihnachtsdeko, Weihnachtslieder, Weihnachtsfilme & TV, Geschenke & Bescherung, Plätzchen & Leckereien) · **hard** 5 Kategorien (Weihnachten weltweit, Weihnachtsmärkte, Weihnachtswetter, Die Weihnachtsgeschichte, Bräuche & Legenden) · **kids** noch keine. Jede Kategorie hat rank 1–5 komplett, teils mit Doppelungen.
-- Startfragen stehen als eigene Kategorie im Katalog und erscheinen nicht auf dem Board: `category` exakt `Buzzerfrage` · `mode` `normal` (bzw. `kids`) · `rank` 1. Leicht und schnell zu beantworten, bringen keine Punkte.
+- Startfragen stehen als eigene Kategorie im Katalog und erscheinen nicht auf dem Board: `category` exakt `buzz` · `mode` `normal` (bzw. `kids`) · nur `question` und `correct` werden gebraucht, wobei `correct` hier die **Antwort als Text** enthält (nicht A/B/C). `rank`, `answerA–C` und `funFact` bleiben leer. Leicht und schnell zu beantworten, bringen keine Punkte. Beispiel: `normal,buzz,,Wie viele Kerzen hat ein Adventskranz?,,,,Vier,`
 - CSV-Export: Trennzeichen Komma, Kopfzeile mit den Spaltennamen wie oben, Felder mit Komma in Anführungszeichen. Spaltennamen nicht umbenennen, die App liest sie wörtlich.
 
 ## Technik (Coding-Chat)
@@ -58,7 +58,7 @@ Stand: 17.12.2026 · Ziel: spielbereit am **Heiligabend (Do, 24.12.)**, nach dem
 
 ## Bedienung (Moderator)
 - **V1:** Ein Bildschirm, auf den TV gespiegelt. Die richtige Antwort erscheint erst bei der Auflösung, der Moderator muss sie vorher nicht kennen.
-- Tastenkürzel: `A` / `B` / `C` = gewählte Antwort, Leertaste = weiter. Nur bei der Startfrage: `R` / `L` = Rot bzw. Blau hat gebuzzert (nicht `B`, sonst Konflikt mit Antwort B). Alles ist auch per Klick bedienbar.
+- Tastenkürzel: `A` / `B` / `C` = gewählte Antwort, Leertaste = weiter. Nur bei der Startfrage: `R` / `L` = Rot bzw. Blau hat gebuzzert (nicht `B`, sonst Konflikt mit Antwort B), Wertung durch den Moderator per Klick. Alles ist auch per Klick bedienbar.
 - **Später:** eigene Moderator-Ansicht im zweiten Fenster mit Lösungen und Steuerung
 
 ## Arbeitsweise
@@ -73,7 +73,7 @@ Stand: 17.12.2026 · Ziel: spielbereit am **Heiligabend (Do, 24.12.)**, nach dem
 - Board, Fragenansicht, Auflösung, Punktestand, Feldstatus (Teamfarbe/grau)
 - Startfrage → Runde 1 → Zwischenscreen (Runde 2 / Neues Spiel / Fertig) → Siegerbildschirm, mit Zugwechsel nach jeder Frage; gespielte Kategorien werden nicht wiederholt
 - Katalog mit den 50 vorhandenen Fragen (korrigiert, mit falschen Antworten und Fun Facts), wird als CSV über ein Datei-Auswahlfeld auf dem Startbildschirm geladen
-- **To-do Konzept-Chat:** Buzzerfragen fürs Sheet erstellen (ca. 8–10 für `normal`, 3–5 für `kids`), Format siehe Fragenkatalog
+- **To-do:** Buzzerfragen fürs Sheet erstellen (ca. 8–10 für `normal`, 3–5 für `kids`), Format siehe Fragenkatalog (`category` = `buzz`, offene Frage mit Antwort in `correct`)
 
 **Phase 2 – Show-Gefühl (bis Mo, 21.12.)**
 - Animationen und Sounds
