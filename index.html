@@ -37,12 +37,10 @@
             <input type="file" id="input-catalog" accept=".csv">
         </div>
 
-        <button id="btn-start">Spiel starten</button>
+        <button id="btn-start" class="btn">Spiel starten</button>
     </section>
 
     <section id="screen-board" class="screen">
-        <h1>Spielbrett</h1>
-        
         <div id="scoreboard">
             <span id="score-red"></span>
             <span id="turn-info"></span>
@@ -58,33 +56,33 @@
         <h2 id="question-text">Kann hier die Frage stehen?</h2>
 
         <div id="buzzer-options" hidden>
-            <button id="btn-buzz-red"></button>
-            <button id="btn-buzz-blue"></button>
+            <button id="btn-buzz-red" class="btn btn-red">Buzzer Rot</button>
+            <button id="btn-buzz-blue" class="btn btn-blue">Buzzer Blau</button>
         </div>
 
         <div id="buzzer-reveal" hidden>
-            <button id="btn-show-solution">Lösung zeigen</button>
+            <button id="btn-show-solution" class="btn">Lösung zeigen</button>
         </div>
 
         <div id="buzzer-judge" hidden>
             <p id="buzzer-solution"></p>
             <div id="judge-buttons">
-                <button id="btn-judge-correct">Richtig</button>
-                <button id="btn-judge-wrong">Falsch</button>
+                <button id="btn-judge-correct" class="btn">Richtig</button>
+                <button id="btn-judge-wrong" class="btn">Falsch</button>
             </div>
         </div>
 
         <div id="answers" class="answers">
-            <button class="answer" data-answer="A">A: <span id="answer-a"></span></button>
-            <button class="answer" data-answer="B">B: <span id="answer-b"></span></button>
-            <button class="answer" data-answer="C">C: <span id="answer-c"></span></button>
+            <button class="answer" data-answer="A"><span id="answer-a"></span></button>
+            <button class="answer" data-answer="B"><span id="answer-b"></span></button>
+            <button class="answer" data-answer="C"><span id="answer-c"></span></button>
         </div>
 
         <div id="resolution" hidden>
             <p id="resolution-result">Hier kommt das Ergebnis!</p>
             <p id="resolution-funfact">Etwas interessantes über die Antwort</p>
 
-            <button id="btn-continue">Weiter</button>
+            <button id="btn-continue" class="btn">Weiter</button>
         </div>
     </section>
 
@@ -99,18 +97,18 @@
                 <option value="hard">Schwer</option>
                 <option value="kids">Kids</option>
             </select>
-            <button id="btn-round2">Runde 2 starten</button>
+            <button id="btn-round2" class="btn">Runde 2 starten</button>
         </div>
 
-        <button id="btn-finale" disabled>Finale</button>
-        <button id="btn-new-game">Neues Spiel</button>
-        <button id="btn-finish">Spiel beenden</button>
+        <button id="btn-finale" disabled class="btn">Finale</button>
+        <button id="btn-new-game" class="btn">Neues Spiel</button>
+        <button id="btn-finish" class="btn">Spiel beenden</button>
     </section>
 
     <section id="screen-winner" class="screen">
         <h1 id="winner-title"></h1>
         <p id="winner-scores"></p>
-        <button data-target="screen-start">Hauptmenü</button>
+        <button data-target="screen-start" class="btn">Hauptmenü</button>
     </section>
 
     <script src="js/lib/papaparse.min.js"></script>

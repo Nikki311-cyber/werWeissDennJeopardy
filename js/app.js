@@ -240,6 +240,8 @@ function renderScores() {
 
     const teamName = currentTeamName();
     document.getElementById("turn-info").textContent = teamName + " ist am Zug";
+
+    document.getElementById("scoreboard").dataset.turn = game.turn;
 }
 
 function isBoardFinished() {

@@ -8002,3 +8002,128 @@ K15-5-4  (CSV-Zeile 1001)
   URL: https://www.pnc.com/insights/wealth-management/markets-economy/the-cost-of-christmas-rises-in-pncs-2026-index.html
   Beleg: „the ‚True Cost of Christmas‘ rises 2.1% to $223,602.76 in 2026“
 
+
+==============================================================================
+STARTFRAGEN (category = buzz) · ergänzt am 21.12.2026
+==============================================================================
+
+BUZZ-NORMAL-01  (CSV-Zeile 1002)
+  Modus/Kategorie: normal | buzz
+  Frage: Wie heißt der grüne Weihnachtsmuffel aus dem Kinderbuch von Dr. Seuss?
+  Antwort: Der Grinch
+  Quelle: Penguin Random House – How the Grinch Stole Christmas! by Dr. Seuss
+  URL: https://www.penguinrandomhouse.com/books/688545/how-the-grinch-stole-christmas-by-dr-seuss/
+  Beleg: Kinderbuch von Dr. Seuss, 1957 erstmals erschienen
+
+BUZZ-NORMAL-02  (CSV-Zeile 1003)
+  Modus/Kategorie: normal | buzz
+  Frage: Wie heißt Kevin aus „Kevin – Allein zu Haus“ mit Nachnamen?
+  Antwort: McCallister
+  Quelle: EBSCO Research Starters – Home Alone (film)
+  URL: https://ebsco.com/research-starters/film/home-alone-film
+  Beleg: „The film stars Macaulay Culkin as Kevin McCallister“
+
+BUZZ-NORMAL-03  (CSV-Zeile 1004)
+  Modus/Kategorie: normal | buzz
+  Frage: Auf welchen Wochentag fällt der 1. Advent immer?
+  Antwort: Auf einen Sonntag
+  Quelle: Heidelberg24 – Adventssonntage berechnen
+  URL: https://www.heidelberg24.de/verbraucher/adventssonntage-berechnen-bis-advent-in-excel-zr-94441624.html
+  Beleg: „Der 1. Advent liegt immer vier Sonntage vor Weihnachten“
+
+BUZZ-NORMAL-04  (CSV-Zeile 1005)
+  Modus/Kategorie: normal | buzz
+  Frage: Mit welchem Gefährt fliegt der Weihnachtsmann durch die Nacht?
+  Antwort: Mit dem Schlitten (Rentierschlitten)
+  Quelle: Poets.org (Academy of American Poets) – A Visit from St. Nicholas
+  URL: https://poets.org/poem/visit-st-nicholas
+  Beleg: Gedicht nennt den Schlitten („miniature sleigh“) und die acht Rentiere („eight tiny rein-deer“)
+
+BUZZ-NORMAL-05  (CSV-Zeile 1006)
+  Modus/Kategorie: normal | buzz
+  Frage: Welche Rolle spielt Hugh Grant in „Tatsächlich… Liebe“?
+  Antwort: Den britischen Premierminister
+  Quelle: Filmstarts – Tatsächlich... Liebe
+  URL: https://www.filmstarts.de/kritiken/44445.html
+  Beleg: „Der neue Premierminister (Hugh Grant) hat es schwer, sich in seinem Amt zurechtzufinden“
+
+BUZZ-NORMAL-06  (CSV-Zeile 1007)
+  Modus/Kategorie: normal | buzz
+  Frage: Wie heißt der Film, in dem Will Ferrell einen viel zu groß geratenen Weihnachtself spielt?
+  Antwort: „Buddy – Der Weihnachtself“ (Originaltitel „Elf“)
+  Quelle: Filmstarts – Buddy - Der Weihnachtself
+  URL: https://www.filmstarts.de/kritiken/45156.html
+  Beleg: Besetzung Will Ferrell, Originaltitel: Elf; „Der Elf Buddy (Will Ferrell) ist … viel zu groß geraten“
+
+BUZZ-NORMAL-07  (CSV-Zeile 1008)
+  Modus/Kategorie: normal | buzz
+  Frage: Wie heißt die rot-weiß gestreifte Süßigkeit mit Haken, die man auch an den Baum hängt?
+  Antwort: Zuckerstange
+  Quelle: Food Network UK – Candy canes unwrapped
+  URL: https://foodnetwork.co.uk/articles/candy-canes-unwrapped-the-sweet-tale-behind-their-shape
+  Beleg: „shaped like a walking stick“; „usually white with red stripes“
+
+BUZZ-NORMAL-08  (CSV-Zeile 1009)
+  Modus/Kategorie: normal | buzz
+  Frage: Auf welches Datum fällt der zweite Weihnachtsfeiertag?
+  Antwort: 26. Dezember
+  Quelle: Landesbildungsserver BW – Lernkartei Religion: Kirchenjahr
+  URL: https://www.lehrerfortbildung-bw.de/u_gewi/religion-ev/gym/bp2004/fb1/9_bspl/12_karten/3/lernjahr1.pdf
+  Beleg: „Weihnachten (25. und 26.12.)“
+
+BUZZ-NORMAL-09  (CSV-Zeile 1010)
+  Modus/Kategorie: normal | buzz
+  Frage: Auf welches Datum fällt Heiligabend?
+  Antwort: 24. Dezember
+  Quelle: Monrose – Adventszeit 2026: Bräuche, Daten, Bedeutung
+  URL: https://monrose.de/2026/11/09/adventszeit-2026-braeuche-daten-bedeutung/
+  Beleg: „endet mit Heiligabend am 24. Dezember“
+
+BUZZ-NORMAL-10  (CSV-Zeile 1011)
+  Modus/Kategorie: normal | buzz
+  Frage: Welche Farbe hat der Mantel des Weihnachtsmanns heute meistens?
+  Antwort: Rot
+  Quelle: Coca-Cola Deutschland – Highlights 1930 bis 1939
+  URL: https://www.coca-cola.com/de/de/social/1930
+  Beleg: Sundbloms Weihnachtsmann „mit weißem Bart und rotem Mantel“ prägt die moderne Vorstellung
+
+BUZZ-KIDS-11  (CSV-Zeile 1012)
+  Modus/Kategorie: kids | buzz
+  Frage: Welche Tiere ziehen den Schlitten des Weihnachtsmanns?
+  Antwort: Rentiere
+  Quelle: Poets.org (Academy of American Poets) – A Visit from St. Nicholas
+  URL: https://poets.org/poem/visit-st-nicholas
+  Beleg: Gedicht nennt den Schlitten („miniature sleigh“) und die acht Rentiere („eight tiny rein-deer“)
+
+BUZZ-KIDS-12  (CSV-Zeile 1013)
+  Modus/Kategorie: kids | buzz
+  Frage: Wie heißt der Schneemann aus „Die Eiskönigin“?
+  Antwort: Olaf
+  Quelle: Netzwelt – Diese 15 Nebendarsteller stahlen den Stars die Show
+  URL: https://www.netzwelt.de/buzz/190805_16-15-nebendarsteller-stahlen-stars-show.html
+  Beleg: „Olaf, der Schneemann. Er wurde von Anna und Elsa gebaut“
+
+BUZZ-KIDS-13  (CSV-Zeile 1014)
+  Modus/Kategorie: kids | buzz
+  Frage: Was stellen viele Kinder am Abend vor dem Nikolaustag vor die Tür?
+  Antwort: Ihre Stiefel (oder Schuhe)
+  Quelle: Deutsche Seemannsmission – St. Nikolaus und die Seeleute
+  URL: https://seemannsmission.org/?p=2976
+  Beleg: Kinder putzen am Vorabend des Nikolaustags ihre Stiefel, morgens ist etwas Süßes darin
+
+BUZZ-KIDS-14  (CSV-Zeile 1015)
+  Modus/Kategorie: kids | buzz
+  Frage: Welche Farbe hat der Mantel des Weihnachtsmanns?
+  Antwort: Rot
+  Quelle: Coca-Cola Deutschland – Highlights 1930 bis 1939
+  URL: https://www.coca-cola.com/de/de/social/1930
+  Beleg: Weihnachtsmann „mit weißem Bart und rotem Mantel“
+
+BUZZ-KIDS-15  (CSV-Zeile 1016)
+  Modus/Kategorie: kids | buzz
+  Frage: Wie heißt der grüne Weihnachtsmuffel, der den Leuten Weihnachten stehlen will?
+  Antwort: Der Grinch
+  Quelle: Penguin Random House – How the Grinch Stole Christmas! by Dr. Seuss
+  URL: https://www.penguinrandomhouse.com/books/688545/how-the-grinch-stole-christmas-by-dr-seuss/
+  Beleg: Titel: „How the Grinch Stole Christmas!“, Dr. Seuss 1957
+
